@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatAtlas — National Statistics Explorer</title>
+<meta name="description" content="Headline statistics for eight major economies — population, GDP, GDP per capita, growth, life expectancy, unemployment — from the World Bank.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">StatAtlas</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#/">Board</a>
+      <a href="#/compare/">Compare</a>
+      <a href="#/about">About the data</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>StatAtlas — a national statistics explorer. Figures: World Bank, World Development Indicators. Population, GDP, GDP per capita, GDP growth and population growth: 2024. Life expectancy: 2023. Unemployment: 2025, modelled ILO estimate.</p>
+    <p>Eight countries: Indonesia · United States · China · India · Japan · Germany · Brazil · United Kingdom.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
